@@ -1,0 +1,201 @@
+@use "/src/sass/base/variables.scss" as *;
+
+.footer {
+    &__wrapper {
+        padding-top: 50px;
+    }
+
+    &__header {
+        font-weight: 500;
+        font-size: 16px;
+        text-transform: uppercase;
+        color: $light;
+    }
+
+    &__text {
+        margin-top: 40px;
+        font-weight: 400;
+        font-size: 16px;
+        color: $light;
+    }
+
+    &__fieldset {
+        border: none;
+        margin: 0;
+        padding: 0;
+    }
+
+    &__input {
+        margin-top: 40px;
+        padding: 0 0 15px 0;
+        height: 32px;
+        width: 293px;
+        background-color: transparent;
+        border: none;
+        border-bottom: 1px solid $ui-active;
+        font-weight: 400;
+        font-size: 14px;
+        color: $ui-active;
+
+        &::placeholder {
+            font-weight: 400;
+            font-size: 14px;
+            color: $ui-active;
+        }
+
+    }
+
+    &__check-block {
+        display: flex;
+        align-items: center;
+        margin-top: 20px;
+        color: $light;
+
+        a {
+            color: #a22dc6;
+            text-decoration: none;
+            margin-left: 4px;
+        }
+    }
+
+    &__checkbox {
+        margin-right: 15px;
+        border: 1px solid $light;
+        border-radius: 2px;
+        width: 15px;
+        height: 15px;
+        background-color: transparent;
+        appearance: none;
+
+        &:checked {
+            background-color: #0d6efd;
+            border-color: #0d6efd;
+            background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3e%3cpath fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='m6 10 3 3 6-6'/%3e%3c/svg%3e");
+        }
+    }
+
+    &__btn {
+        margin-top: 20px;
+    }
+
+    &__links {
+        display: flex;
+        margin-top: 40px;
+        width: 212px;
+        justify-content: space-between;
+        flex-wrap: wrap;
+    }
+
+    &__cat-links {
+        margin-top: 40px;
+        padding: 0;
+        list-style-type: none;
+    }
+
+    &__cat-links-element {
+        margin-top: 20px;
+
+        a {
+            text-decoration: none;
+            color: $light;
+        }
+    }
+
+    &__links-information {
+        margin-top: 40px;
+    }
+
+    &__follow {
+        margin-top: 40px;
+    }
+
+    &__follow-icons {
+        display: flex;
+        margin-top: 40px;
+        gap: 10px;
+
+        a {
+            display: block;
+            color: $light;
+
+            span {
+                display: block;
+                width: 24px;
+                height: 24px;
+                font-size: 20px;
+            }
+        }
+    }
+
+    &__copyright {
+        margin-top: 40px;
+        padding-bottom: 50px;
+
+    }
+
+    &__copyright-text {
+        display: block;
+        text-align: center;
+        font-weight: 400;
+        font-size: 14px;
+        color: $light;
+    }
+}
+
+@media screen and (min-width: 768px) {
+    .footer {
+        &__wrapper-info {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        &__links {
+            width: 428px;
+        }
+
+        &__links-information {
+            margin-top: 0;
+        }
+    }
+}
+
+@media screen and (min-width: 1200px) {
+    .footer {
+        &__wrapper {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        &__wrapper-info {
+            width: 683px;
+        }
+
+        &__links {
+            margin-top: 0;
+        }
+
+        &__follow {
+            margin-top: 0;
+        }
+
+        &__copyright {
+            margin-top: 50px;
+        }
+    }
+}
+
+@media screen and (min-width: 1920px) {
+    .footer {
+        &__wrapper {
+            padding-top: 80px;
+        }
+
+        &__wrapper-info {
+            width: 883px;
+        }
+
+        &__copyright {
+            margin-top: 18px;
+        }
+    }
+}

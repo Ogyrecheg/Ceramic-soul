@@ -1,0 +1,44 @@
+@use "/src/sass/base/variables.scss" as *;
+
+@mixin title {
+    font-weight: 500;
+    text-transform: uppercase;
+    color: $dark;
+    line-height: normal;
+    text-align: center;
+}
+
+@mixin button {
+    display: block;
+    padding: 0 10px;
+    border: 1px solid $dark;
+    border-radius: 2px;
+    text-align: center;
+    color: $dark;
+    font-weight: 400;
+    text-transform: uppercase;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+@mixin decoration {
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    span {
+        display: block;
+        border: 1px solid $dark;
+        width: 200px;
+        height: 0px;
+
+        &:nth-child(1) {
+            transform: translateX(0px);
+        }
+
+        &:nth-child(2) {
+            transform: translateY(99px) translateX(-99px) rotate(90deg);
+        }
+    }
+}

@@ -1,0 +1,73 @@
+@use "/src/sass/base/mixins.scss" as *;
+@use "/src/sass/base/variables.scss" as *;
+
+.about {
+    padding-top: 50px;
+
+    &__title {
+        margin-top: 60px;
+    }
+
+    &__wrapper {
+        margin-top: 60px;
+        display: flex;
+        gap: 35px;
+        flex-wrap: wrap;
+    }
+
+    &__img {
+        object-fit: cover;
+        box-shadow: 5px 5px 10px 0 rgba(0, 0, 0, 0.25);
+    }
+
+    &__text {
+        font-weight: 400;
+        font-size: 16px;
+        color: $dark;
+    }
+}
+
+@media screen and (min-width: 768px) {
+    .about {
+        &__img-block {
+            padding: 0 60px;
+        }
+
+        &__img {
+            width: 600px;
+        }
+    }
+}
+
+@media screen and (min-width: 1200px) {
+    .about {
+        &__wrapper {
+            gap: 20px;
+        }
+
+        &__img-block {
+            padding: 0;
+        }
+
+        &__img {
+            width: 550px;
+        }
+
+        &__text {
+            width: 570px;
+        }
+    }
+}
+
+@media screen and (min-width: 1920px) {
+    .about {
+        &__img {
+            width: 700px;
+        }
+
+        &__text {
+            width: 720px;
+            font-size: 20px;
+        }
+    }
+}
